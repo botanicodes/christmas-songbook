@@ -1,14 +1,22 @@
 import { renderApp, screen } from '@/testing/test-utils'
 
 describe('songbook', () => {
-  it('redirects home to the song list', async () => {
+  it('shows the song list at the base URL', async () => {
     const { router } = renderApp('/')
     expect(await screen.findByRole('heading', { name: 'Christmas Songbook' })).toBeInTheDocument()
+    expect(screen.getByRole('list', { name: 'Songs' }).querySelectorAll('li').length).toBeGreaterThan(20)
+    expect(router.state.location.pathname).toBe('/')
+  })
+
+  it('also shows the song list at /songs without redirecting', async () => {
+    const { router } = renderApp('/songs?q=silent')
+    expect(await screen.findByRole('link', { name: /silent night/i })).toBeInTheDocument()
     expect(router.state.location.pathname).toBe('/songs')
+    expect(router.state.location.search).toBe('?q=silent')
   })
 
   it('filters songs by title or lyric', async () => {
-    const { user } = renderApp('/songs')
+    const { user } = renderApp('/')
     const search = await screen.findByRole('searchbox', { name: /search songs/i })
 
     await user.type(search, 'upsot')
@@ -24,7 +32,7 @@ describe('songbook', () => {
   })
 
   it('opens a song, moves to the next one, and returns to the search', async () => {
-    const { user, router } = renderApp('/songs?q=silent')
+    const { user, router } = renderApp('/?q=silent')
     await user.click(await screen.findByRole('link', { name: /silent night/i }))
 
     expect(await screen.findByRole('heading', { name: 'Silent Night' })).toBeInTheDocument()
@@ -37,6 +45,7 @@ describe('songbook', () => {
 
     await user.click(screen.getByRole('link', { name: /close and return/i }))
     await screen.findByRole('searchbox')
+    expect(router.state.location.pathname).toBe('/')
     expect(router.state.location.search).toBe('?q=silent')
   })
 
@@ -49,7 +58,7 @@ describe('songbook', () => {
     await user.keyboard('{ArrowLeft}')
     expect(router.state.location.pathname).toBe('/songs/silent-night')
     await user.keyboard('{Escape}')
-    expect(router.state.location.pathname).toBe('/songs')
+    expect(router.state.location.pathname).toBe('/')
   })
 
   it('redirects old song ids to the new address', async () => {

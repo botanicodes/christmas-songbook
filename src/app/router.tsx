@@ -1,20 +1,19 @@
-import { createBrowserRouter, Navigate, type RouteObject } from 'react-router'
+import { createBrowserRouter, type RouteObject } from 'react-router'
 
 import { RouteError } from '@/components/errors/route-error'
 import { paths } from '@/config/paths'
 
 import { RootLayout } from './routes/root'
 
+const songListRoute = async () => ({ Component: (await import('./routes/songs/song-list')).SongListRoute })
+
 export const routes: RouteObject[] = [
   {
     element: <RootLayout />,
     errorElement: <RouteError />,
     children: [
-      { path: paths.home.path, element: <Navigate to={paths.songs.getHref()} replace /> },
-      {
-        path: paths.songs.path,
-        lazy: async () => ({ Component: (await import('./routes/songs/song-list')).SongListRoute }),
-      },
+      { path: paths.songs.path, lazy: songListRoute },
+      { path: paths.songs.legacyPath, lazy: songListRoute },
       {
         path: paths.song.path,
         lazy: async () => ({ Component: (await import('./routes/songs/song')).SongRoute }),
