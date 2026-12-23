@@ -24,6 +24,10 @@ describe('parseSong', () => {
     expect(parseSong('a', '---\ntitle: A\n---\nla la').aliases).toEqual([])
   })
 
+  it.each(['description', 'summary'])('reads the list text from "%s"', (key) => {
+    expect(parseSong('a', `---\ntitle: A\n${key}: " A quiet lullaby "\n---\nla`).description).toBe('A quiet lullaby')
+  })
+
   it('handles Windows line endings', () => {
     expect(parseSong('a', '---\r\ntitle: A\r\n---\r\nla la').title).toBe('A')
   })
@@ -32,6 +36,7 @@ describe('parseSong', () => {
     ['no frontmatter', 'Just lyrics'],
     ['no title', '---\naliases: [x]\n---\nla'],
     ['blank title', '---\ntitle: "  "\n---\nla'],
+    ['description not text', '---\ntitle: A\ndescription: [x]\n---\nla'],
     ['aliases not a list', '---\ntitle: A\naliases: old\n---\nla'],
   ])('rejects a file with %s', (_, source) => {
     expect(() => parseSong('bad', source)).toThrow(SongParseError)

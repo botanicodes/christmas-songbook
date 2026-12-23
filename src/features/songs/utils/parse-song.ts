@@ -24,6 +24,7 @@ export function slugFromPath(filePath: string): string {
  * ---
  * title: Silent Night
  * aliases: [silentnight]   # optional
+ * description: A quiet lullaby   # optional, shown in the song list ("summary" also works)
  * ---
  *
  * Silent night, holy night
@@ -52,9 +53,16 @@ export function parseSong(slug: string, source: string): Song {
     throw new SongParseError(slug, '"aliases" must be a list, e.g. [old-id]')
   }
 
+  const rawDescription = meta.description ?? meta.summary ?? ''
+  if (typeof rawDescription !== 'string') {
+    throw new SongParseError(slug, '"description" (or "summary") must be text; try putting it in quotes')
+  }
+  const description = rawDescription.trim()
+
   return {
     slug,
     title,
+    ...(description && { description }),
     aliases: rawAliases.map(String),
     lyrics: source.slice(match[0].length).trim(),
   }

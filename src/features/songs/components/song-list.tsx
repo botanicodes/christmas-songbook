@@ -4,15 +4,12 @@ import { Link } from 'react-router'
 import { paths } from '@/config/paths'
 
 import type { Song } from '../types'
+import { songPreview } from '../utils/song-preview'
 
 type SongListProps = {
   songs: Song[]
   /** Current search, carried to the song page so "back" returns to the same results. */
   query?: string
-}
-
-function firstLine(lyrics: string) {
-  return lyrics.split('\n').find((line) => line.trim() && !line.startsWith('#'))?.replace(/^>\s*/, '') ?? ''
 }
 
 export function SongList({ songs, query }: SongListProps) {
@@ -29,7 +26,7 @@ export function SongList({ songs, query }: SongListProps) {
               <span className="font-heading group-hover:text-accent-foreground block truncate text-lg font-medium">
                 {song.title}
               </span>
-              <span className="text-muted-foreground font-lyrics block truncate text-sm italic">{firstLine(song.lyrics)}</span>
+              <span className="text-muted-foreground font-lyrics block truncate text-sm italic">{songPreview(song)}</span>
             </span>
             <ChevronRightIcon
               aria-hidden="true"
