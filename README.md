@@ -43,6 +43,7 @@ npm run new-song -- "Little Drummer Boy"
 ---
 title: Little Drummer Boy
 aliases: [drummer-boy]   # optional: old addresses that should redirect here
+description: A drummer boy's gift   # optional: shown in the song list instead of the first line
 ---
 
 Come they told me, pa rum pum pum pum
@@ -58,6 +59,8 @@ Little baby, pa rum pum pum pum
 
 - A **blank line** starts a new verse; each line break is kept as written.
 - `*italics*` shows softer (good for echo parts), `**bold**` shows in the accent color.
+- To label a verse or refrain, put it in bold on the line above: `**Verse 2**` (or `> **Refrain**` inside a chorus).
+- The song list shows `description` (`summary` also works) under the title. Without one, it shows the first lyric line, skipping labels.
 - The list is sorted by title automatically.
 
 You can add songs right on GitHub (**Add file → Create new file** in `src/content/songs/`). Committing to `main` deploys the site. If a song file is missing its title or has broken frontmatter, the build fails with a message naming the file, and the live site stays as it was.

@@ -4,6 +4,8 @@ export type Song = {
   title: string
   /** Old/alternate slugs that should redirect to this song. */
   aliases: string[]
+  /** Optional text for the song list. Without it, the list shows the first lyric line. */
+  description?: string
   /** Lyrics as Markdown. Blank lines separate verses. */
   lyrics: string
 }

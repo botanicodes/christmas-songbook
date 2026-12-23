@@ -2,52 +2,61 @@
 title: "We Three Kings"
 ---
 
-We three kings of Orient are
-Bearing gifts we traverse afar
-Field and fountain, moor and mountain
-Following yonder star
+We three kings of Orient are;
+bearing gifts we traverse afar,
+field and fountain, moor and mountain,
+following yonder star.
 
-> O star of wonder, star of night
-> Star with royal beauty bright
-> Westward leading, still proceeding
-> Guide us to thy perfect light
+> **Refrain**
+> O star of wonder, star of light,
+> star with royal beauty bright,
+> westward leading, still proceeding,
+> guide us to thy perfect light.
 
-Born a King on Bethlehem's plain
-Gold I bring to crown Him again
-King forever, ceasing never
-Over us all to reign
+**Verse 2**
+Born a King on Bethlehem's plain,
+gold I bring to crown him again,
+King forever, ceasing never,
+over us all to reign.
 
-> O star of wonder, star of night
-> Star with royal beauty bright
-> Westward leading, still proceeding
-> Guide us to thy perfect light
+> **Refrain**
+> O star of wonder, star of light,
+> star with royal beauty bright,
+> westward leading, still proceeding,
+> guide us to thy perfect light.
 
-Frankincense to offer have I
-Incense owns a Deity nigh
-Prayer and praising, all men raising
-Worship Him, God most high
+**Verse 3**
+Frankincense to offer have I;
+incense owns a Deity nigh;
+prayer and praising, voices raising,
+worshiping God on high.
 
-> O star of wonder, star of night
-> Star with royal beauty bright
-> Westward leading, still proceeding
-> Guide us to thy perfect light
+> **Refrain**
+> O star of wonder, star of light,
+> star with royal beauty bright,
+> westward leading, still proceeding,
+> guide us to thy perfect light.
 
-Myrrh is mine, its bitter perfume
-Breathes a life of gathering gloom
-Sorrowing, sighing, bleeding, dying
-Sealed in the stone-cold tomb
+**Verse 4**
+Myrrh is mine; its bitter perfume
+breathes a life of gathering gloom;
+sorrowing, sighing, bleeding, dying,
+sealed in the stone-cold tomb.
 
-> O star of wonder, star of night
-> Star with royal beauty bright
-> Westward leading, still proceeding
-> Guide us to thy perfect light
+> **Refrain**
+> O star of wonder, star of light,
+> star with royal beauty bright,
+> westward leading, still proceeding,
+> guide us to thy perfect light.
 
-Glorious now behold Him arise
-King and God and sacrifice
-Alleluia, Alleluia
-Sounds through the earth and skies
+**Verse 5**
+Glorious now behold him arise;
+King and God and sacrifice:
+Alleluia, Alleluia,
+sounds through the earth and skies.
 
-> O star of wonder, star of night
-> Star with royal beauty bright
-> Westward leading, still proceeding
-> Guide us to thy perfect light
+> **Refrain**
+> O star of wonder, star of light,
+> star with royal beauty bright,
+> westward leading, still proceeding,
+> guide us to thy perfect light.
