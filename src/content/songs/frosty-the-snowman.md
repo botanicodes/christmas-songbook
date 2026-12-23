@@ -1,38 +1,59 @@
 ---
 title: "Frosty the Snowman"
 aliases: [frosty]
+description: "Frosty the Snowman, was a jolly, happy soul"
 ---
 
-Frosty the Snowman, was a jolly happy soul,
-With a corn cob pipe and a button nose, and two eyes made of coal.
+Frosty the Snowman
+Was a jolly, happy soul
+With a corncob pipe and a button nose
+And two eyes made out of coal
 
-Frosty the Snowman, is a fairytale, they say.
-He was made of snow, but the children know he came to life one day.
+Frosty the Snowman
+Is a fairy tale they say
+He was made of snow, but the children know
+How he came to life one day
 
-There must have been some magic in that old silk hat they found,
+There must have been some magic
+In that old silk hat they found
+For when they placed it on his head
+He began to dance around!
 
-For when they placed it on his head, he began to dance around!
+O Frosty the Snowman
+Was alive as he could be
+And the children say he could laugh and play
+Just the same as you and me
 
-Oh, Frosty, the Snowman, was alive as he could be;
-and the children say he could laugh and play,
-just the same as you and me.
+*Thumpety thump thump*
+*Thumpety thump thump*
+Look at Frosty go
+*Thumpety thump thump*
+*Thumpety thump thump*
+Over the hills of snow
 
-Thumpety thump, thump, thumpety thump, thump,
-look at Frosty go.
+Frosty the Snowman
+Knew the sun was hot that day
+So he said "Let's run and we'll have some fun now
+Before I melt away."
 
-Thumpety thump, thump, thumpety thump, thump,
-over the hills of snow.
+Down to the village
+With a broomstick in his hand
+Running here and there all around the square
+Saying "Catch me if you can!"
 
-Frosty the Snowman, knew the sun was hot that day,
-so he said, "Let's run, and we'll have some fun now, before I melt away."
+He led them down the streets of town
+Right to the traffic cop
+And he only paused a moment when
+He heard him holler "Stop!"
 
-Down to the village, with a broomstick in his hand,
-Running here and there, all around the square,
-sayin', "Catch me if you can."
+For Frosty the Snowman
+Had to hurry on his way
+But he waved goodbye saying "Don't you cry,
+I'll be back again some day."
 
-He led them down the streets of town, right to the traffic cop;
-
-and only paused a moment, when he heard him holler, "Stop!"
-
-For Frosty, the Snowman, had to hurry on his way,
-But he waved goodbye, sayin' "Don't cry, I'll be back again some day.
+*Thumpety thump thump*
+*Thumpety thump thump*
+Look at Frosty go
+*Thumpety thump thump*
+*Thumpety thump thump*
+Over the hills of snow
